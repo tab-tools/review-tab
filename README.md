@@ -67,6 +67,10 @@ For readers who want the technical detail:
 - The browser opens on its own once a review is ready, and does so instantly for the first review in a given project. If a review is already open and Claude makes new changes, the existing tab refreshes in place with the updated diff — no new tab opens. This keeps your focus in one place. When you close a tab, it sends a close beacon so the server knows, ensuring the next review can open a fresh tab even if the diff hasn't changed.
 - Mode selections are stored independently per mode under the key `cr-state-{mode}-{sig}` in both sessionStorage and localStorage. This means you can switch between Last Prompt and All Changes modes, make different keep/restore decisions in each, and both will persist. The apply modal displays which mode you're currently in, so you never accidentally apply the wrong mode's selections. Only the active mode's selections are applied; the other mode's selections remain untouched and can be revisited later.
 
+## Demo
+
+https://x.com/nishitkhalpada/status/2097527919765787112?a=tWnsTqgkiH-rrrS7ONQ&s=20
+
 ## Feedback
 
 This is a young project built to close a specific gap in Claude Code's workflow. If something doesn't work the way you'd expect, or you have an idea that would make it more useful, please open an issue. A clear description of what you expected versus what happened is the most useful thing you can include.
